@@ -1,0 +1,6 @@
+com\example\CricDAO.class
+com\example\ListCricServlet.class
+com\example\AddCricServlet.class
+com\example\Cric.class
+com\example\DeleteCricServlet.class
+com\example\UpdateCricServlet.class
